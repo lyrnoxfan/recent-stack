@@ -1,0 +1,14 @@
+# build artifacts
+build/
+out/
+dexin/
+releases/
+*.apk
+*.idsig
+*.aab
+classes.dex
+unsigned.apk
+aligned.apk
+# signing keys (never commit)
+*.jks
+*.keystore
